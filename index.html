@@ -1,0 +1,147 @@
+o<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Alliance Boys Highschool LMS</title>
+  <link rel="stylesheet" href="style.css" />
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+  />
+</head>
+<body>
+  <header>
+    <div class="logo">
+      <h1>Alliance Boys Highschool LMS</h1>
+    </div>
+    <div class="teacher-profile">
+      <img src="85454229-8898-4608-ba56-611038e1527d.jpg" alt="Teacher Seth Lorenz Ochien" />
+      <p><strong>Teacher:</strong>Seth Lorenz Ochieng</p>
+    </div>
+    <nav>
+      <button onclick="showSection('dashboard')">Dashboard</button>
+      <button onclick="showSection('attendance')">Attendance</button>
+      <button onclick="showSection('marks')">Marks</button>
+      <button onclick="showSection('lessons')">Lessons</button>
+      <button onclick="showSection('quiz')">Quiz</button>
+      <button onclick="showSection('announcements')">Announcements</button>
+    </nav>
+  </header>
+
+  <main>
+ 
+    <section id="dashboard">
+      <h2>Dashboard</h2>
+      <div class="stats">
+        <div class="card">
+          <h3>Students</h3>
+          <p>20</p>
+        </div>
+        <div class="card">
+          <h3>Lessons</h3>
+          <p>10</p>
+        </div>
+        <div class="card">
+          <h3>Quizzes</h3>
+          <p>3</p>
+        </div>
+      </div>
+    </section>
+
+  
+    <section id="attendance" class="hidden">
+      <h2>Attendance Tracker</h2>
+      <table id="attendanceTable">
+        <thead>
+          <tr>
+            <th>Student Name</th>
+            <th>Monday</th>
+            <th>Tuesday</th>
+            <th>Wednesday</th>
+            <th>Thursday</th>
+            <th>Friday</th>
+          </tr>
+        </thead>
+        <tbody></tbody>
+      </table>
+    </section>
+
+    <section id="marks" class="hidden">
+      <h2>Student Marks</h2>
+      <table id="marksTable">
+        <thead>
+          <tr>
+            <th>Student Name</th>
+            <th>Geography</th>
+            <th>Computer studies</th>
+            <th>business studies</th>
+          </tr>
+        </thead>
+        <tbody></tbody>
+      </table>
+    </section>
+
+ 
+    <section id="lessons" class="hidden">
+      <h2>Digital Lessons</h2>
+      <ul>
+        <li>🌍 Geography: Introduction to Maps</li>
+        <li>💼 Business Studies: Entrepreneurship</li>
+        <li>📊 computer studies:Programming</li>
+      </ul>
+    </section>
+
+
+    <section id="quiz" class="hidden">
+      <h2>Quick Quiz</h2>
+      <p><strong>Question:</strong> What is the capital city of Kenya?</p>
+      <button onclick="checkAnswer('Nairobi')">Nairobi</button>
+      <button onclick="checkAnswer('Kisumu')">Kisumu</button>
+      <button onclick="checkAnswer('Mombasa')">Mombasa</button>
+      <p id="quizResult"></p>
+   
+<p>1. In programming, what does HTML stand for?</p>
+<p>2. Which symbol is used to denote a single-line comment in JavaScript?</p>
+<p>3. What is the output of: console.log(2 + "2") in JavaScript?</p>
+<p>4. What does CSS stand for?</p>
+
+
+<p>5. What is the main goal of entrepreneurship?</p>
+<p>6. What do we call the money used to start and run a business?</p>
+<p>7. What is the difference between a good and a service?</p>
+
+
+<p>8. What is the capital city of Kenya?</p>
+<p>9. Name the largest continent in the world.</p>
+<p>10. What natural feature separates Africa and Europe?</p>
+
+    </section>
+
+
+    <section id="announcements" class="hidden">
+      <h2>Announcements</h2>
+      <ul id="newsBoard">
+        <li>📢 Midterm exams start next Monday.</li>
+        <li>🎉 Science Fair scheduled for next Friday.</li>
+        <li>💻 New lesson on Business Innovation uploaded!</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-container">
+      <p>&copy; 2025 Alliance Boys School. All rights reserved.</p>
+      <div class="social-icons">
+        <a href="#"><i class="fab fa-facebook-f"></i></a>
+        <a href="#"><i class="fab fa-twitter"></i></a>
+        <a href="#"><i class="fab fa-instagram"></i></a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
+
